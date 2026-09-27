@@ -3,10 +3,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:red_wifi/main.dart';
 
 void main() {
-  testWidgets('La app se construye y muestra el título', (WidgetTester tester) async {
-    await tester.pumpWidget(const WifiStatusApp());
+  testWidgets('La app se construye y muestra Explore', (WidgetTester tester) async {
+    await tester.pumpWidget(const TravelAgencyApp());
 
-    // Solo verificamos que exista el texto del AppBar
-    expect(find.text('Estado WiFi'), findsOneWidget);
+    // Verificamos que se muestre el texto de Explore en el HomePage
+    expect(find.text('Explore'), findsOneWidget);
   });
 }
